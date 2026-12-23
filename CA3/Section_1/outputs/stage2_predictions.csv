@@ -1,0 +1,385 @@
+model,model_key,file,ground_truth,condition,open_top1,open_conf,closed_top1,closed_conf,native_correct,closed_correct
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,original,tabby,0.4011963903903961,tabby cat,0.9867047071456909,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,gaussian_blur,tabby,0.21682533621788025,tabby cat,0.9586260914802551,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,brightness_low,tabby,0.41341185569763184,tabby cat,0.9863749742507935,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,contrast_low,tabby,0.47675666213035583,tabby cat,0.9906226992607117,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,gaussian_noise,tabby,0.39208272099494934,tabby cat,0.987991988658905,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,grayscale,tabby,0.2947598397731781,tabby cat,0.9795310497283936,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,occlusion,tabby,0.05400220304727554,tabby cat,0.5760006308555603,True,True
+ResNet50,resnet50,01_tabby_cat.jpg,tabby cat,downscale,tabby,0.1743180900812149,tabby cat,0.9757496118545532,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,original,golden retriever,0.4100911617279053,golden retriever,0.9862155914306641,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,gaussian_blur,golden retriever,0.46265149116516113,golden retriever,0.9893039464950562,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,brightness_low,golden retriever,0.4320932924747467,golden retriever,0.9878814220428467,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,contrast_low,golden retriever,0.4417444169521332,golden retriever,0.9885298609733582,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,gaussian_noise,golden retriever,0.3789738118648529,golden retriever,0.9855750799179077,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,grayscale,golden retriever,0.5385522842407227,golden retriever,0.9916179776191711,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,occlusion,golden retriever,0.305225133895874,golden retriever,0.9709713459014893,True,True
+ResNet50,resnet50,02_golden_retriever.jpg,golden retriever,downscale,golden retriever,0.552431046962738,golden retriever,0.9936270713806152,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,original,sports car,0.5717800259590149,sports car,0.992201566696167,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,gaussian_blur,sports car,0.4298897087574005,sports car,0.9856481552124023,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,brightness_low,sports car,0.5711102485656738,sports car,0.9922252893447876,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,contrast_low,sports car,0.5717577338218689,sports car,0.9922532439231873,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,gaussian_noise,sports car,0.4675329923629761,sports car,0.9889484643936157,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,grayscale,sports car,0.40591809153556824,sports car,0.9850547313690186,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,occlusion,sports car,0.5422869324684143,sports car,0.9828223586082458,True,True
+ResNet50,resnet50,03_sports_car.jpg,sports car,downscale,sports car,0.4194306433200836,sports car,0.9911642670631409,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,original,coffee mug,0.4153537154197693,coffee mug,0.9895402789115906,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,gaussian_blur,coffee mug,0.2935772240161896,coffee mug,0.9811045527458191,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,brightness_low,coffee mug,0.4371972680091858,coffee mug,0.9910925030708313,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,contrast_low,coffee mug,0.4141221046447754,coffee mug,0.9898421168327332,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,gaussian_noise,coffee mug,0.38759464025497437,coffee mug,0.9878780841827393,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,grayscale,coffee mug,0.3655499815940857,coffee mug,0.9875431060791016,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,occlusion,coffee mug,0.4850860834121704,coffee mug,0.9909512996673584,True,True
+ResNet50,resnet50,04_coffee_mug.jpg,coffee mug,downscale,coffee mug,0.11316819489002228,coffee mug,0.947796106338501,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),original,notebook,0.41664549708366394,laptop (notebook computer),0.9910077452659607,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),gaussian_blur,notebook,0.26294657588005066,laptop (notebook computer),0.9839159846305847,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),brightness_low,notebook,0.3635479211807251,laptop (notebook computer),0.9891589283943176,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),contrast_low,notebook,0.3639824688434601,laptop (notebook computer),0.9888131022453308,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),gaussian_noise,notebook,0.29855629801750183,laptop (notebook computer),0.9867571592330933,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),grayscale,notebook,0.3243263363838196,laptop (notebook computer),0.9868934154510498,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),occlusion,notebook,0.16226674616336823,laptop (notebook computer),0.9717813730239868,True,True
+ResNet50,resnet50,05_laptop.jpg,laptop (notebook computer),downscale,sunscreen,0.07283279299736023,laptop (notebook computer),0.1701292246580124,False,True
+ResNet50,resnet50,06_zebra.jpg,zebra,original,zebra,0.42891061305999756,zebra,0.9841030836105347,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,gaussian_blur,zebra,0.4110433757305145,zebra,0.9718621969223022,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,brightness_low,zebra,0.4710782468318939,zebra,0.9865549802780151,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,contrast_low,zebra,0.4680536985397339,zebra,0.9864555597305298,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,gaussian_noise,zebra,0.6242797374725342,zebra,0.9925053119659424,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,grayscale,zebra,0.5135030746459961,zebra,0.9886073470115662,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,occlusion,zebra,0.4906705617904663,zebra,0.9821606874465942,True,True
+ResNet50,resnet50,06_zebra.jpg,zebra,downscale,zebra,0.08525160700082779,zebra,0.6335218548774719,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,original,pizza,0.4953838288784027,pizza,0.9878450036048889,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,gaussian_blur,pizza,0.37463217973709106,pizza,0.9785397052764893,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,brightness_low,pizza,0.4913656413555145,pizza,0.9875131249427795,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,contrast_low,pizza,0.5125511288642883,pizza,0.9887973666191101,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,gaussian_noise,pizza,0.5418701767921448,pizza,0.9904218912124634,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,grayscale,pizza,0.7701836824417114,pizza,0.9955807328224182,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,occlusion,pizza,0.6047367453575134,pizza,0.9901695847511292,True,True
+ResNet50,resnet50,07_pizza.jpg,pizza,downscale,consomme,0.22315430641174316,pizza,0.6557760238647461,False,True
+ResNet50,resnet50,08_daisy.jpg,daisy,original,daisy,0.5311112999916077,daisy,0.990503191947937,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,gaussian_blur,daisy,0.5367018580436707,daisy,0.9909107089042664,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,brightness_low,daisy,0.5303822159767151,daisy,0.9904616475105286,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,contrast_low,daisy,0.527225136756897,daisy,0.9903145432472229,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,gaussian_noise,daisy,0.5421376824378967,daisy,0.990971565246582,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,grayscale,daisy,0.494269996881485,daisy,0.9890845417976379,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,occlusion,daisy,0.32591480016708374,daisy,0.975864827632904,True,True
+ResNet50,resnet50,08_daisy.jpg,daisy,downscale,daisy,0.48044830560684204,daisy,0.9887901544570923,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,original,monarch,0.37817272543907166,monarch butterfly,0.9794456362724304,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,gaussian_blur,monarch,0.28818538784980774,monarch butterfly,0.9032315015792847,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,brightness_low,monarch,0.3855613172054291,monarch butterfly,0.9801668524742126,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,contrast_low,monarch,0.3708095848560333,monarch butterfly,0.9785386919975281,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,gaussian_noise,monarch,0.38833001255989075,monarch butterfly,0.9754455089569092,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,grayscale,monarch,0.3693966567516327,monarch butterfly,0.9664361476898193,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,occlusion,monarch,0.2698605954647064,monarch butterfly,0.9383243918418884,True,True
+ResNet50,resnet50,09_monarch_butterfly.jpg,monarch butterfly,downscale,daisy,0.06754299253225327,daisy,0.5080442428588867,False,False
+ResNet50,resnet50,10_airliner.jpg,airliner,original,airliner,0.39190226793289185,airliner,0.9845753908157349,True,True
+ResNet50,resnet50,10_airliner.jpg,airliner,gaussian_blur,warplane,0.1622748076915741,airliner,0.9574589133262634,False,True
+ResNet50,resnet50,10_airliner.jpg,airliner,brightness_low,airliner,0.3733135759830475,airliner,0.983635663986206,True,True
+ResNet50,resnet50,10_airliner.jpg,airliner,contrast_low,airliner,0.39877554774284363,airliner,0.9851884841918945,True,True
+ResNet50,resnet50,10_airliner.jpg,airliner,gaussian_noise,airliner,0.34588423371315,airliner,0.9832774996757507,True,True
+ResNet50,resnet50,10_airliner.jpg,airliner,grayscale,airliner,0.4450411796569824,airliner,0.9879289269447327,True,True
+ResNet50,resnet50,10_airliner.jpg,airliner,occlusion,airship,0.35911017656326294,airliner,0.6284452080726624,False,True
+ResNet50,resnet50,10_airliner.jpg,airliner,downscale,airliner,0.24778462946414948,airliner,0.9726169109344482,True,True
+ResNet50,resnet50,11_banana.jpg,banana,original,banana,0.44235193729400635,banana,0.9857940077781677,True,True
+ResNet50,resnet50,11_banana.jpg,banana,gaussian_blur,banana,0.33354395627975464,banana,0.9735085368156433,True,True
+ResNet50,resnet50,11_banana.jpg,banana,brightness_low,banana,0.42516398429870605,banana,0.984713077545166,True,True
+ResNet50,resnet50,11_banana.jpg,banana,contrast_low,banana,0.471486896276474,banana,0.9874115586280823,True,True
+ResNet50,resnet50,11_banana.jpg,banana,gaussian_noise,banana,0.40227460861206055,banana,0.9835910201072693,True,True
+ResNet50,resnet50,11_banana.jpg,banana,grayscale,banana,0.5347378253936768,banana,0.9897151589393616,True,True
+ResNet50,resnet50,11_banana.jpg,banana,occlusion,banana,0.872983455657959,banana,0.9982023239135742,True,True
+ResNet50,resnet50,11_banana.jpg,banana,downscale,banana,0.1979343444108963,banana,0.9334748387336731,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,original,strawberry,0.5172641277313232,strawberry,0.9893400073051453,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,gaussian_blur,strawberry,0.5686782598495483,strawberry,0.9910703897476196,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,brightness_low,strawberry,0.5385578870773315,strawberry,0.9902294278144836,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,contrast_low,strawberry,0.5633581280708313,strawberry,0.9913705587387085,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,gaussian_noise,strawberry,0.5079572796821594,strawberry,0.9892310500144958,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,grayscale,strawberry,0.6273175477981567,strawberry,0.9902160167694092,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,occlusion,strawberry,0.5479541420936584,strawberry,0.9891945123672485,True,True
+ResNet50,resnet50,12_strawberry.jpg,strawberry,downscale,strawberry,0.5382893681526184,strawberry,0.9919201135635376,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,original,tabby,0.35828614234924316,tabby cat,0.9872962236404419,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,gaussian_blur,Egyptian cat,0.1918279379606247,tabby cat,0.973484218120575,False,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,brightness_low,tabby,0.32348042726516724,tabby cat,0.9851190447807312,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,contrast_low,tabby,0.325153648853302,tabby cat,0.9865553379058838,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,gaussian_noise,tabby,0.41903260350227356,tabby cat,0.9923120141029358,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,grayscale,tabby,0.3908925950527191,tabby cat,0.9917482137680054,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,occlusion,tabby,0.36652299761772156,tabby cat,0.9889974594116211,True,True
+MobileNetV3-Large,mobilenet_v3_large,01_tabby_cat.jpg,tabby cat,downscale,pickelhaube,0.10972467064857483,tabby cat,0.9338511824607849,False,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,original,golden retriever,0.8081469535827637,golden retriever,0.9984208345413208,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,gaussian_blur,golden retriever,0.9175037145614624,golden retriever,0.9996540546417236,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,brightness_low,golden retriever,0.835846483707428,golden retriever,0.9987962245941162,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,contrast_low,golden retriever,0.804630696773529,golden retriever,0.99847012758255,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,gaussian_noise,golden retriever,0.7979906797409058,golden retriever,0.9984279870986938,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,grayscale,golden retriever,0.899703323841095,golden retriever,0.9991269707679749,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,occlusion,golden retriever,0.7672367095947266,golden retriever,0.9976892471313477,True,True
+MobileNetV3-Large,mobilenet_v3_large,02_golden_retriever.jpg,golden retriever,downscale,golden retriever,0.9241582751274109,golden retriever,0.9996730089187622,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,original,sports car,0.8701897263526917,sports car,0.9989607334136963,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,gaussian_blur,sports car,0.7590346932411194,sports car,0.9978712797164917,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,brightness_low,sports car,0.8492678999900818,sports car,0.9985263347625732,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,contrast_low,sports car,0.8441396951675415,sports car,0.9984034895896912,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,gaussian_noise,sports car,0.5542247891426086,sports car,0.9940513968467712,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,grayscale,sports car,0.7929246425628662,sports car,0.9985591769218445,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,occlusion,sports car,0.8539792895317078,sports car,0.9987667798995972,True,True
+MobileNetV3-Large,mobilenet_v3_large,03_sports_car.jpg,sports car,downscale,sports car,0.7537462115287781,sports car,0.9988376498222351,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,original,coffee mug,0.7766851186752319,coffee mug,0.9985867738723755,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,gaussian_blur,coffee mug,0.6026996970176697,coffee mug,0.9972043633460999,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,brightness_low,coffee mug,0.7315399050712585,coffee mug,0.9984369874000549,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,contrast_low,coffee mug,0.7270023822784424,coffee mug,0.9984487295150757,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,gaussian_noise,coffee mug,0.5490521192550659,coffee mug,0.9957199692726135,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,grayscale,coffee mug,0.7292693257331848,coffee mug,0.9983787536621094,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,occlusion,coffee mug,0.5808625817298889,coffee mug,0.9960907101631165,True,True
+MobileNetV3-Large,mobilenet_v3_large,04_coffee_mug.jpg,coffee mug,downscale,coffee mug,0.1315273493528366,coffee mug,0.9760103821754456,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),original,notebook,0.30525174736976624,laptop (notebook computer),0.9878596663475037,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),gaussian_blur,laptop,0.24222518503665924,laptop (notebook computer),0.9316412806510925,False,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),brightness_low,notebook,0.2929469347000122,laptop (notebook computer),0.9860126376152039,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),contrast_low,notebook,0.3191477358341217,laptop (notebook computer),0.987837016582489,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),gaussian_noise,notebook,0.2516861855983734,laptop (notebook computer),0.9878294467926025,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),grayscale,notebook,0.15050244331359863,laptop (notebook computer),0.9844464659690857,True,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),occlusion,monitor,0.10198567062616348,laptop (notebook computer),0.9630586504936218,False,True
+MobileNetV3-Large,mobilenet_v3_large,05_laptop.jpg,laptop (notebook computer),downscale,modem,0.1321934014558792,laptop (notebook computer),0.4542860984802246,False,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,original,zebra,0.8000943064689636,zebra,0.9974998831748962,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,gaussian_blur,zebra,0.7960821986198425,zebra,0.9968404769897461,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,brightness_low,zebra,0.8120793700218201,zebra,0.9976108074188232,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,contrast_low,zebra,0.8109180331230164,zebra,0.9976751208305359,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,gaussian_noise,zebra,0.8244688510894775,zebra,0.9977909326553345,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,grayscale,zebra,0.8668226003646851,zebra,0.9984623193740845,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,occlusion,zebra,0.7853554487228394,zebra,0.9974006414413452,True,True
+MobileNetV3-Large,mobilenet_v3_large,06_zebra.jpg,zebra,downscale,triceratops,0.4525516629219055,zebra,0.7259163856506348,False,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,original,pizza,0.8509172797203064,pizza,0.9987236857414246,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,gaussian_blur,pizza,0.31307172775268555,pizza,0.9817675948143005,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,brightness_low,pizza,0.8507918119430542,pizza,0.9985548853874207,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,contrast_low,pizza,0.8287696838378906,pizza,0.9981698989868164,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,gaussian_noise,pizza,0.8555132746696472,pizza,0.9987819790840149,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,grayscale,soup bowl,0.24702082574367523,pizza,0.9438251256942749,False,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,occlusion,pizza,0.7334088087081909,pizza,0.9963371753692627,True,True
+MobileNetV3-Large,mobilenet_v3_large,07_pizza.jpg,pizza,downscale,hot pot,0.2168477177619934,pizza,0.8642277121543884,False,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,original,daisy,0.7793002724647522,daisy,0.996951699256897,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,gaussian_blur,daisy,0.8192760348320007,daisy,0.9977729916572571,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,brightness_low,daisy,0.7932012677192688,daisy,0.9972658157348633,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,contrast_low,daisy,0.7749261260032654,daisy,0.9968708157539368,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,gaussian_noise,daisy,0.8083531260490417,daisy,0.997340738773346,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,grayscale,daisy,0.8418093919754028,daisy,0.9980024695396423,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,occlusion,daisy,0.285734623670578,daisy,0.9732754826545715,True,True
+MobileNetV3-Large,mobilenet_v3_large,08_daisy.jpg,daisy,downscale,daisy,0.8385258316993713,daisy,0.9982560276985168,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,original,monarch,0.7992229461669922,monarch butterfly,0.9889575839042664,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,gaussian_blur,monarch,0.3637450635433197,monarch butterfly,0.6445356011390686,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,brightness_low,monarch,0.8194094300270081,monarch butterfly,0.9881042838096619,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,contrast_low,monarch,0.8213449716567993,monarch butterfly,0.9931954145431519,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,gaussian_noise,monarch,0.8134793639183044,monarch butterfly,0.9926447868347168,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,grayscale,monarch,0.5479772686958313,monarch butterfly,0.8615180253982544,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,occlusion,monarch,0.7352247834205627,monarch butterfly,0.9822494983673096,True,True
+MobileNetV3-Large,mobilenet_v3_large,09_monarch_butterfly.jpg,monarch butterfly,downscale,daisy,0.17728972434997559,daisy,0.8163426518440247,False,False
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,original,airliner,0.5903893709182739,airliner,0.9965309500694275,True,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,gaussian_blur,warplane,0.2903141975402832,airliner,0.902448296546936,False,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,brightness_low,airliner,0.3922295868396759,airliner,0.9946439266204834,True,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,contrast_low,airliner,0.3840218186378479,airliner,0.994657039642334,True,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,gaussian_noise,airliner,0.4165446162223816,airliner,0.9924771189689636,True,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,grayscale,airliner,0.3953515887260437,airliner,0.9949080348014832,True,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,occlusion,airship,0.4687538146972656,airliner,0.6383491158485413,False,True
+MobileNetV3-Large,mobilenet_v3_large,10_airliner.jpg,airliner,downscale,airliner,0.3757191002368927,airliner,0.9918375611305237,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,original,banana,0.8214656710624695,banana,0.9981812238693237,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,gaussian_blur,banana,0.7134177088737488,banana,0.9968966245651245,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,brightness_low,banana,0.775973916053772,banana,0.9974415302276611,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,contrast_low,banana,0.8258374333381653,banana,0.9980656504631042,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,gaussian_noise,banana,0.8355259895324707,banana,0.9982592463493347,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,grayscale,banana,0.7424356341362,banana,0.9971334934234619,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,occlusion,banana,0.8220875263214111,banana,0.9981714487075806,True,True
+MobileNetV3-Large,mobilenet_v3_large,11_banana.jpg,banana,downscale,banana,0.5023109316825867,banana,0.9949823021888733,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,original,strawberry,0.8351296782493591,strawberry,0.9975294470787048,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,gaussian_blur,strawberry,0.8076491951942444,strawberry,0.9974539875984192,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,brightness_low,strawberry,0.7877990007400513,strawberry,0.9969512224197388,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,contrast_low,strawberry,0.8235405683517456,strawberry,0.9974483251571655,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,gaussian_noise,strawberry,0.7558122277259827,strawberry,0.9961347579956055,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,grayscale,strawberry,0.5055959224700928,strawberry,0.9907872080802917,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,occlusion,strawberry,0.8482793569564819,strawberry,0.9974126219749451,True,True
+MobileNetV3-Large,mobilenet_v3_large,12_strawberry.jpg,strawberry,downscale,strawberry,0.7921080589294434,strawberry,0.997077226638794,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,original,tabby,0.4728212356567383,tabby cat,0.995933473110199,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,gaussian_blur,tiger cat,0.3694513738155365,tabby cat,0.983606219291687,False,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,brightness_low,tiger cat,0.3004792630672455,tabby cat,0.9842200875282288,False,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,contrast_low,tabby,0.408607542514801,tabby cat,0.9950626492500305,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,gaussian_noise,tabby,0.5302841067314148,tabby cat,0.9958404898643494,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,grayscale,tabby,0.5577327013015747,tabby cat,0.996752917766571,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,occlusion,tabby,0.3530946969985962,tabby cat,0.9895488023757935,True,True
+ViT-B/16,vit_b_16,01_tabby_cat.jpg,tabby cat,downscale,tabby,0.4120631217956543,tabby cat,0.9937490224838257,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,original,golden retriever,0.8658111691474915,golden retriever,0.9984666109085083,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,gaussian_blur,golden retriever,0.866016685962677,golden retriever,0.9987632036209106,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,brightness_low,golden retriever,0.7045028209686279,golden retriever,0.9973939657211304,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,contrast_low,golden retriever,0.8631572723388672,golden retriever,0.9986820816993713,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,gaussian_noise,golden retriever,0.7650852799415588,golden retriever,0.9970683455467224,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,grayscale,golden retriever,0.922676146030426,golden retriever,0.999237060546875,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,occlusion,golden retriever,0.8587372303009033,golden retriever,0.9979932308197021,True,True
+ViT-B/16,vit_b_16,02_golden_retriever.jpg,golden retriever,downscale,golden retriever,0.8553945422172546,golden retriever,0.9987394213676453,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,original,sports car,0.8671992421150208,sports car,0.9990460276603699,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,gaussian_blur,sports car,0.8974877595901489,sports car,0.9992042183876038,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,brightness_low,sports car,0.8450199961662292,sports car,0.998601496219635,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,contrast_low,sports car,0.610681414604187,sports car,0.9956954717636108,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,gaussian_noise,sports car,0.8564025163650513,sports car,0.9990180730819702,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,grayscale,sports car,0.6755589842796326,sports car,0.9978019595146179,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,occlusion,sports car,0.6720815896987915,sports car,0.9961442947387695,True,True
+ViT-B/16,vit_b_16,03_sports_car.jpg,sports car,downscale,sports car,0.8569652438163757,sports car,0.9993407130241394,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,original,coffee mug,0.8476685881614685,coffee mug,0.998855471611023,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,gaussian_blur,coffee mug,0.9045358896255493,coffee mug,0.999416708946228,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,brightness_low,coffee mug,0.914611279964447,coffee mug,0.9994149208068848,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,contrast_low,coffee mug,0.8929782509803772,coffee mug,0.9992297887802124,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,gaussian_noise,coffee mug,0.834288477897644,coffee mug,0.9987381100654602,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,grayscale,coffee mug,0.7082916498184204,coffee mug,0.99709153175354,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,occlusion,coffee mug,0.8502272367477417,coffee mug,0.9986903071403503,True,True
+ViT-B/16,vit_b_16,04_coffee_mug.jpg,coffee mug,downscale,coffee mug,0.8709812164306641,coffee mug,0.9993510842323303,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),original,notebook,0.8044999837875366,laptop (notebook computer),0.9989596605300903,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),gaussian_blur,laptop,0.21763473749160767,laptop (notebook computer),0.9622995853424072,False,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),brightness_low,notebook,0.698121964931488,laptop (notebook computer),0.9980736970901489,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),contrast_low,notebook,0.7598602771759033,laptop (notebook computer),0.9987020492553711,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),gaussian_noise,notebook,0.5498467087745667,laptop (notebook computer),0.9968906044960022,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),grayscale,notebook,0.8055607080459595,laptop (notebook computer),0.9993160963058472,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),occlusion,notebook,0.6077383160591125,laptop (notebook computer),0.9985089898109436,True,True
+ViT-B/16,vit_b_16,05_laptop.jpg,laptop (notebook computer),downscale,modem,0.20291654765605927,laptop (notebook computer),0.7909914255142212,False,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,original,zebra,0.8924691677093506,zebra,0.9987791180610657,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,gaussian_blur,zebra,0.8649501204490662,zebra,0.9982964396476746,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,brightness_low,zebra,0.7760852575302124,zebra,0.9974232912063599,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,contrast_low,zebra,0.711871862411499,zebra,0.997061550617218,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,gaussian_noise,zebra,0.8720938563346863,zebra,0.9986845850944519,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,grayscale,zebra,0.8921231627464294,zebra,0.9986497759819031,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,occlusion,zebra,0.7164006233215332,zebra,0.9963046312332153,True,True
+ViT-B/16,vit_b_16,06_zebra.jpg,zebra,downscale,zebra,0.5921275615692139,zebra,0.9409040212631226,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,original,pizza,0.9022018909454346,pizza,0.9985558390617371,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,gaussian_blur,pizza,0.8104248642921448,pizza,0.998683512210846,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,brightness_low,pizza,0.8768543004989624,pizza,0.9982773065567017,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,contrast_low,pizza,0.9092877507209778,pizza,0.9987931251525879,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,gaussian_noise,pizza,0.8748675584793091,pizza,0.9981215596199036,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,grayscale,pizza,0.9418152570724487,pizza,0.9988364577293396,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,occlusion,pizza,0.7552283406257629,pizza,0.9960941672325134,True,True
+ViT-B/16,vit_b_16,07_pizza.jpg,pizza,downscale,potpie,0.5739952921867371,pizza,0.9773290753364563,False,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,original,daisy,0.9039287567138672,daisy,0.9987807869911194,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,gaussian_blur,daisy,0.9071149230003357,daisy,0.9988607168197632,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,brightness_low,daisy,0.8738359212875366,daisy,0.9984424710273743,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,contrast_low,daisy,0.7614700198173523,daisy,0.9967441558837891,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,gaussian_noise,daisy,0.8850869536399841,daisy,0.9984323382377625,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,grayscale,daisy,0.9004381895065308,daisy,0.9988675117492676,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,occlusion,daisy,0.8885460495948792,daisy,0.9983276724815369,True,True
+ViT-B/16,vit_b_16,08_daisy.jpg,daisy,downscale,daisy,0.8885300755500793,daisy,0.9987156391143799,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,original,monarch,0.8859930634498596,monarch butterfly,0.9987123012542725,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,gaussian_blur,monarch,0.8215199112892151,monarch butterfly,0.9886593818664551,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,brightness_low,monarch,0.7162593007087708,monarch butterfly,0.9971006512641907,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,contrast_low,monarch,0.6867429614067078,monarch butterfly,0.9965910911560059,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,gaussian_noise,monarch,0.8782246112823486,monarch butterfly,0.9985619187355042,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,grayscale,monarch,0.887861967086792,monarch butterfly,0.9867931008338928,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,occlusion,monarch,0.6835218071937561,monarch butterfly,0.9958494901657104,True,True
+ViT-B/16,vit_b_16,09_monarch_butterfly.jpg,monarch butterfly,downscale,comic book,0.2433089315891266,daisy,0.86379474401474,False,False
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,original,airliner,0.8495599627494812,airliner,0.9988895058631897,True,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,gaussian_blur,airliner,0.7454999685287476,airliner,0.9973363280296326,True,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,brightness_low,space shuttle,0.0550491027534008,airliner,0.4871155917644501,False,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,contrast_low,airliner,0.856065571308136,airliner,0.9989527463912964,True,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,gaussian_noise,airliner,0.7849248647689819,airliner,0.99837327003479,True,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,grayscale,airliner,0.8131542801856995,airliner,0.998953104019165,True,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,occlusion,airship,0.638964831829071,airliner,0.9340762495994568,False,True
+ViT-B/16,vit_b_16,10_airliner.jpg,airliner,downscale,airliner,0.7179800868034363,airliner,0.9977161884307861,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,original,banana,0.8510630130767822,banana,0.9975796341896057,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,gaussian_blur,banana,0.8250579833984375,banana,0.9971355199813843,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,brightness_low,banana,0.7329971194267273,banana,0.9949308037757874,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,contrast_low,banana,0.7898396849632263,banana,0.9960247278213501,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,gaussian_noise,banana,0.7849663496017456,banana,0.9949231743812561,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,grayscale,banana,0.8732138872146606,banana,0.9981765747070312,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,occlusion,banana,0.8822466731071472,banana,0.9982422590255737,True,True
+ViT-B/16,vit_b_16,11_banana.jpg,banana,downscale,banana,0.8150285482406616,banana,0.9969961643218994,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,original,strawberry,0.8798440098762512,strawberry,0.9985328912734985,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,gaussian_blur,strawberry,0.851706326007843,strawberry,0.9980219602584839,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,brightness_low,strawberry,0.828792154788971,strawberry,0.9976909160614014,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,contrast_low,strawberry,0.8649740219116211,strawberry,0.9984105825424194,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,gaussian_noise,strawberry,0.8486262559890747,strawberry,0.9981862902641296,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,grayscale,strawberry,0.7389760613441467,strawberry,0.9971426129341125,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,occlusion,strawberry,0.7767277956008911,strawberry,0.9970644116401672,True,True
+ViT-B/16,vit_b_16,12_strawberry.jpg,strawberry,downscale,strawberry,0.8704203963279724,strawberry,0.9983781576156616,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,original,tabby cat,0.9923094511032104,tabby cat,0.9923094511032104,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,gaussian_blur,tabby cat,0.9828652143478394,tabby cat,0.9828652143478394,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,brightness_low,tabby cat,0.98021000623703,tabby cat,0.98021000623703,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,contrast_low,tabby cat,0.987578809261322,tabby cat,0.987578809261322,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,gaussian_noise,tabby cat,0.9894290566444397,tabby cat,0.9894290566444397,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,grayscale,tabby cat,0.9802666306495667,tabby cat,0.9802666306495667,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,occlusion,tabby cat,0.9822112917900085,tabby cat,0.9822112917900085,True,True
+CLIP ViT-B/32,clip,01_tabby_cat.jpg,tabby cat,downscale,tabby cat,0.8766371011734009,tabby cat,0.8766371011734009,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,original,golden retriever,0.9998518228530884,golden retriever,0.9998518228530884,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,gaussian_blur,golden retriever,0.9981243014335632,golden retriever,0.9981243014335632,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,brightness_low,golden retriever,0.9972711205482483,golden retriever,0.9972711205482483,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,contrast_low,golden retriever,0.9975494742393494,golden retriever,0.9975494742393494,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,gaussian_noise,golden retriever,0.9995495676994324,golden retriever,0.9995495676994324,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,grayscale,golden retriever,0.9968313574790955,golden retriever,0.9968313574790955,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,occlusion,golden retriever,0.9995161294937134,golden retriever,0.9995161294937134,True,True
+CLIP ViT-B/32,clip,02_golden_retriever.jpg,golden retriever,downscale,golden retriever,0.9986168146133423,golden retriever,0.9986168146133423,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,original,sports car,0.9992251396179199,sports car,0.9992251396179199,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,gaussian_blur,sports car,0.9918245673179626,sports car,0.9918245673179626,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,brightness_low,sports car,0.9989801049232483,sports car,0.9989801049232483,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,contrast_low,sports car,0.9992691874504089,sports car,0.9992691874504089,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,gaussian_noise,sports car,0.9995500445365906,sports car,0.9995500445365906,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,grayscale,sports car,0.9996086955070496,sports car,0.9996086955070496,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,occlusion,sports car,0.9971668124198914,sports car,0.9971668124198914,True,True
+CLIP ViT-B/32,clip,03_sports_car.jpg,sports car,downscale,sports car,0.985228419303894,sports car,0.985228419303894,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,original,coffee mug,0.9963957667350769,coffee mug,0.9963957667350769,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,gaussian_blur,coffee mug,0.9973920583724976,coffee mug,0.9973920583724976,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,brightness_low,coffee mug,0.9980791807174683,coffee mug,0.9980791807174683,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,contrast_low,coffee mug,0.9985882639884949,coffee mug,0.9985882639884949,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,gaussian_noise,coffee mug,0.9990348815917969,coffee mug,0.9990348815917969,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,grayscale,coffee mug,0.9976182579994202,coffee mug,0.9976182579994202,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,occlusion,coffee mug,0.9996782541275024,coffee mug,0.9996782541275024,True,True
+CLIP ViT-B/32,clip,04_coffee_mug.jpg,coffee mug,downscale,coffee mug,0.9977130889892578,coffee mug,0.9977130889892578,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),original,laptop computer,0.8799905180931091,laptop computer,0.8799905180931091,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),gaussian_blur,laptop computer,0.9172637462615967,laptop computer,0.9172637462615967,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),brightness_low,laptop computer,0.7892976403236389,laptop computer,0.7892976403236389,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),contrast_low,laptop computer,0.8673259019851685,laptop computer,0.8673259019851685,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),gaussian_noise,laptop computer,0.9610578417778015,laptop computer,0.9610578417778015,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),grayscale,laptop computer,0.6251952052116394,laptop computer,0.6251952052116394,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),occlusion,laptop computer,0.9636348485946655,laptop computer,0.9636348485946655,True,True
+CLIP ViT-B/32,clip,05_laptop.jpg,laptop (notebook computer),downscale,laptop computer,0.9626250267028809,laptop computer,0.9626250267028809,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,original,zebra,0.9999868869781494,zebra,0.9999868869781494,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,gaussian_blur,zebra,0.9999418258666992,zebra,0.9999418258666992,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,brightness_low,zebra,0.9999790191650391,zebra,0.9999790191650391,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,contrast_low,zebra,0.9999794960021973,zebra,0.9999794960021973,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,gaussian_noise,zebra,0.9999823570251465,zebra,0.9999823570251465,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,grayscale,zebra,0.9999840259552002,zebra,0.9999840259552002,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,occlusion,zebra,0.9999728202819824,zebra,0.9999728202819824,True,True
+CLIP ViT-B/32,clip,06_zebra.jpg,zebra,downscale,zebra,0.9155963659286499,zebra,0.9155963659286499,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,original,pizza,0.9997326731681824,pizza,0.9997326731681824,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,gaussian_blur,pizza,0.9998530149459839,pizza,0.9998530149459839,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,brightness_low,pizza,0.9995079040527344,pizza,0.9995079040527344,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,contrast_low,pizza,0.9998352527618408,pizza,0.9998352527618408,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,gaussian_noise,pizza,0.9995792508125305,pizza,0.9995792508125305,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,grayscale,pizza,0.9899416565895081,pizza,0.9899416565895081,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,occlusion,pizza,0.9998078942298889,pizza,0.9998078942298889,True,True
+CLIP ViT-B/32,clip,07_pizza.jpg,pizza,downscale,pizza,0.9998175501823425,pizza,0.9998175501823425,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,original,daisy,0.9999338388442993,daisy,0.9999338388442993,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,gaussian_blur,daisy,0.9997958540916443,daisy,0.9997958540916443,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,brightness_low,daisy,0.999724805355072,daisy,0.999724805355072,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,contrast_low,daisy,0.9997401833534241,daisy,0.9997401833534241,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,gaussian_noise,daisy,0.9999464750289917,daisy,0.9999464750289917,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,grayscale,daisy,0.9999128580093384,daisy,0.9999128580093384,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,occlusion,daisy,0.9992679953575134,daisy,0.9992679953575134,True,True
+CLIP ViT-B/32,clip,08_daisy.jpg,daisy,downscale,daisy,0.9996395111083984,daisy,0.9996395111083984,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,original,monarch butterfly,0.9995250701904297,monarch butterfly,0.9995250701904297,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,gaussian_blur,monarch butterfly,0.9517589211463928,monarch butterfly,0.9517589211463928,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,brightness_low,monarch butterfly,0.9991164803504944,monarch butterfly,0.9991164803504944,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,contrast_low,monarch butterfly,0.9985707998275757,monarch butterfly,0.9985707998275757,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,gaussian_noise,monarch butterfly,0.9992555975914001,monarch butterfly,0.9992555975914001,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,grayscale,monarch butterfly,0.9766743183135986,monarch butterfly,0.9766743183135986,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,occlusion,monarch butterfly,0.9964666366577148,monarch butterfly,0.9964666366577148,True,True
+CLIP ViT-B/32,clip,09_monarch_butterfly.jpg,monarch butterfly,downscale,daisy,0.5859441161155701,daisy,0.5859441161155701,False,False
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,original,airliner,0.9996138215065002,airliner,0.9996138215065002,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,gaussian_blur,airliner,0.9989789724349976,airliner,0.9989789724349976,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,brightness_low,airliner,0.9986728429794312,airliner,0.9986728429794312,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,contrast_low,airliner,0.9991438388824463,airliner,0.9991438388824463,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,gaussian_noise,airliner,0.9989318251609802,airliner,0.9989318251609802,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,grayscale,airliner,0.9989616870880127,airliner,0.9989616870880127,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,occlusion,airliner,0.9846838116645813,airliner,0.9846838116645813,True,True
+CLIP ViT-B/32,clip,10_airliner.jpg,airliner,downscale,airliner,0.997948944568634,airliner,0.997948944568634,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,original,banana,0.9999426603317261,banana,0.9999426603317261,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,gaussian_blur,banana,0.9999207258224487,banana,0.9999207258224487,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,brightness_low,banana,0.9999368190765381,banana,0.9999368190765381,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,contrast_low,banana,0.9999347925186157,banana,0.9999347925186157,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,gaussian_noise,banana,0.9999397993087769,banana,0.9999397993087769,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,grayscale,banana,0.999729573726654,banana,0.999729573726654,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,occlusion,banana,0.9996073842048645,banana,0.9996073842048645,True,True
+CLIP ViT-B/32,clip,11_banana.jpg,banana,downscale,banana,0.9999262094497681,banana,0.9999262094497681,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,original,strawberry,0.9999696016311646,strawberry,0.9999696016311646,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,gaussian_blur,strawberry,0.9999232292175293,strawberry,0.9999232292175293,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,brightness_low,strawberry,0.9998337030410767,strawberry,0.9998337030410767,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,contrast_low,strawberry,0.9997642636299133,strawberry,0.9997642636299133,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,gaussian_noise,strawberry,0.999925971031189,strawberry,0.999925971031189,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,grayscale,strawberry,0.9338863492012024,strawberry,0.9338863492012024,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,occlusion,strawberry,0.9994920492172241,strawberry,0.9994920492172241,True,True
+CLIP ViT-B/32,clip,12_strawberry.jpg,strawberry,downscale,strawberry,0.9998321533203125,strawberry,0.9998321533203125,True,True

@@ -1,0 +1,8 @@
+condition,mean_native_change_pp,mean_closed_change_pp
+gaussian_blur,-12.5,0.0
+brightness_low,-4.166666666666666,0.0
+contrast_low,0.0,0.0
+gaussian_noise,0.0,0.0
+grayscale,-2.0833333333333344,0.0
+occlusion,-8.333333333333334,0.0
+downscale,-25.0,-8.333333333333337

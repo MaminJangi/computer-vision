@@ -1,0 +1,5 @@
+model,model_key,n_images,native_accuracy,closed_accuracy,native_top5_accuracy,closed_top5_accuracy,mean_open_confidence,mean_closed_confidence
+ResNet50,resnet50,12,1.0,1.0,1.0,1.0,0.4500136325756709,0.9872730175654093
+MobileNetV3-Large,mobilenet_v3_large,12,1.0,1.0,1.0,1.0,0.7162566011150678,0.9954582254091898
+ViT-B/16,vit_b_16,12,1.0,1.0,1.0,1.0,0.8352550069491068,0.9984242767095566
+CLIP ViT-B/32,clip,12,1.0,1.0,1.0,1.0,0.9888731042544047,0.9888731042544047

@@ -1,0 +1,10 @@
+image,ground_truth,template,top1,confidence,correct
+01_tabby_cat.jpg,tabby cat,plain,tabby cat,0.9923094511032104,True
+01_tabby_cat.jpg,tabby cat,close_up,tabby cat,0.9936178922653198,True
+01_tabby_cat.jpg,tabby cat,scene,tabby cat,0.990638256072998,True
+04_coffee_mug.jpg,coffee mug,plain,coffee mug,0.9963957667350769,True
+04_coffee_mug.jpg,coffee mug,close_up,coffee mug,0.9973479509353638,True
+04_coffee_mug.jpg,coffee mug,scene,coffee mug,0.9856560230255127,True
+10_airliner.jpg,airliner,plain,airliner,0.9996138215065002,True
+10_airliner.jpg,airliner,close_up,airliner,0.9995835423469543,True
+10_airliner.jpg,airliner,scene,airliner,0.9994428753852844,True

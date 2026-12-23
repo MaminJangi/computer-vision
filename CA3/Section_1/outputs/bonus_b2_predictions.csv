@@ -1,0 +1,37 @@
+resolution,short_side_resize,file,ground_truth,native_top1,native_confidence,closed_top1,closed_confidence,native_correct,closed_correct
+128,133,01_tabby_cat.jpg,tabby cat,tabby,0.9586296677589417,tabby cat,0.9999626874923706,True,True
+128,133,02_golden_retriever.jpg,golden retriever,golden retriever,0.9966697096824646,golden retriever,0.9999927282333374,True,True
+128,133,03_sports_car.jpg,sports car,sports car,0.9916213750839233,sports car,0.9999967813491821,True,True
+128,133,04_coffee_mug.jpg,coffee mug,coffee mug,0.9883630871772766,coffee mug,0.9999983310699463,True,True
+128,133,05_laptop.jpg,laptop (notebook computer),notebook,0.742110013961792,laptop (notebook computer),0.9999812841415405,True,True
+128,133,06_zebra.jpg,zebra,zebra,0.9995405673980713,zebra,0.9999939203262329,True,True
+128,133,07_pizza.jpg,pizza,pizza,0.9989020824432373,pizza,0.9999949932098389,True,True
+128,133,08_daisy.jpg,daisy,daisy,0.999562680721283,daisy,0.9999954700469971,True,True
+128,133,09_monarch_butterfly.jpg,monarch butterfly,monarch,0.9998313188552856,monarch butterfly,0.9999948740005493,True,True
+128,133,10_airliner.jpg,airliner,airliner,0.9302026033401489,airliner,0.9999905824661255,True,True
+128,133,11_banana.jpg,banana,banana,0.9987494945526123,banana,0.9999880790710449,True,True
+128,133,12_strawberry.jpg,strawberry,strawberry,0.9993113279342651,strawberry,0.9999892711639404,True,True
+224,232,01_tabby_cat.jpg,tabby cat,tabby,0.4011963903903961,tabby cat,0.9867047071456909,True,True
+224,232,02_golden_retriever.jpg,golden retriever,golden retriever,0.4100911617279053,golden retriever,0.9862155914306641,True,True
+224,232,03_sports_car.jpg,sports car,sports car,0.5717800259590149,sports car,0.992201566696167,True,True
+224,232,04_coffee_mug.jpg,coffee mug,coffee mug,0.4153537154197693,coffee mug,0.9895402789115906,True,True
+224,232,05_laptop.jpg,laptop (notebook computer),notebook,0.41664549708366394,laptop (notebook computer),0.9910077452659607,True,True
+224,232,06_zebra.jpg,zebra,zebra,0.42891061305999756,zebra,0.9841030836105347,True,True
+224,232,07_pizza.jpg,pizza,pizza,0.4953838288784027,pizza,0.9878450036048889,True,True
+224,232,08_daisy.jpg,daisy,daisy,0.5311112999916077,daisy,0.990503191947937,True,True
+224,232,09_monarch_butterfly.jpg,monarch butterfly,monarch,0.37817272543907166,monarch butterfly,0.9794456362724304,True,True
+224,232,10_airliner.jpg,airliner,airliner,0.39190226793289185,airliner,0.9845753908157349,True,True
+224,232,11_banana.jpg,banana,banana,0.44235193729400635,banana,0.9857940077781677,True,True
+224,232,12_strawberry.jpg,strawberry,strawberry,0.5172641277313232,strawberry,0.9893400073051453,True,True
+320,331,01_tabby_cat.jpg,tabby cat,tabby,0.05796116963028908,tabby cat,0.8384784460067749,True,True
+320,331,02_golden_retriever.jpg,golden retriever,golden retriever,0.08528004586696625,golden retriever,0.9038525223731995,True,True
+320,331,03_sports_car.jpg,sports car,sports car,0.16835357248783112,sports car,0.9511297941207886,True,True
+320,331,04_coffee_mug.jpg,coffee mug,coffee mug,0.06571900844573975,coffee mug,0.8839774131774902,True,True
+320,331,05_laptop.jpg,laptop (notebook computer),notebook,0.0825747549533844,laptop (notebook computer),0.9145992994308472,True,True
+320,331,06_zebra.jpg,zebra,zebra,0.0852457582950592,zebra,0.8869513273239136,True,True
+320,331,07_pizza.jpg,pizza,pizza,0.1657102406024933,pizza,0.9415973424911499,True,True
+320,331,08_daisy.jpg,daisy,daisy,0.11071839183568954,daisy,0.9176038503646851,True,True
+320,331,09_monarch_butterfly.jpg,monarch butterfly,monarch,0.04849990829825401,monarch butterfly,0.7948890328407288,True,True
+320,331,10_airliner.jpg,airliner,airliner,0.06815611571073532,airliner,0.8729519248008728,True,True
+320,331,11_banana.jpg,banana,banana,0.09754008799791336,banana,0.9042589068412781,True,True
+320,331,12_strawberry.jpg,strawberry,strawberry,0.11884745210409164,strawberry,0.9229904413223267,True,True

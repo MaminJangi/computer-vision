@@ -1,0 +1,2 @@
+status,expected_manifest,heldout_images,heldout_predictions,visible_validation_images,visible_validation_predictions,visible_validation_is_heldout
+unavailable,blind_test/labels.csv,0,0,2,8,False

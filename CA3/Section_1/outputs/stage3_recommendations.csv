@@ -1,0 +1,5 @@
+use_case,model,model_key,criterion,closed_accuracy,shared_perturbed_accuracy,native_perturbed_accuracy,latency_ms,end_to_end_ms,fps,params_M,size_MB
+mobile,MobileNetV3-Large,mobilenet_v3_large,Minimize model storage and parameter count,1.0,0.9880952380952381,0.869047619047619,4.617111667297043,7.997461666188125,216.58562150077293,5.483032,22.030096
+real_time,CLIP ViT-B/32,clip,Minimize complete steady-state prediction latency,1.0,0.9880952380952381,0.9880952380952381,4.17402833372762,7.784008333692327,239.57671583579048,151.277313,605.132968
+high_accuracy,ResNet50,resnet50,Maximize shared accuracy/robustness; use broad-label native robustness if tied,1.0,0.9880952380952381,0.9404761904761905,4.579101666483136,7.791810000344412,218.38344567003793,25.557032,102.441032
+constrained,MobileNetV3-Large,mobilenet_v3_large,Minimize parameter and buffer memory,1.0,0.9880952380952381,0.869047619047619,4.617111667297043,7.997461666188125,216.58562150077293,5.483032,22.030096

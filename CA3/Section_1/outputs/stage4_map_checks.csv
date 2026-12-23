@@ -1,0 +1,10 @@
+model,file,method,source_map_shape,map_shape,min,max,class,confidence
+ResNet50,01_tabby_cat.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,tabby,0.4011963903903961
+ResNet50,03_sports_car.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,sports car,0.5717800259590149
+ResNet50,07_pizza.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,pizza,0.4953838288784027
+MobileNetV3-Large,01_tabby_cat.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,tabby,0.35828614234924316
+MobileNetV3-Large,03_sports_car.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,sports car,0.8701897263526917
+MobileNetV3-Large,07_pizza.jpg,Grad-CAM,"(7, 7)","(224, 224)",0.0,1.0,pizza,0.8509172797203064
+ViT-B/16,01_tabby_cat.jpg,Attention rollout,"(14, 14)","(14, 14)",0.0,1.0,tabby,0.4728212356567383
+ViT-B/16,03_sports_car.jpg,Attention rollout,"(14, 14)","(14, 14)",0.0,1.0,sports car,0.8671992421150208
+ViT-B/16,07_pizza.jpg,Attention rollout,"(14, 14)","(14, 14)",0.0,1.0,pizza,0.9022018909454346
