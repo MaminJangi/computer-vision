@@ -1,0 +1,565 @@
+{
+  "notes": "COCO 80-class mapping. 'id' is the COCO category id (used in the annotation files). yolo_index is the contiguous 0..79 index used by Ultralytics; torchvision_index is the position in FasterRCNN weights.meta['categories'] (91 entries, index == COCO id); detr_index is the position in the DETR id2label table (91 entries). Map labels BY NAME.",
+  "categories": [
+    {
+      "id": 1,
+      "name": "person",
+      "yolo_index": 0,
+      "torchvision_index": 1,
+      "detr_index": 1
+    },
+    {
+      "id": 2,
+      "name": "bicycle",
+      "yolo_index": 1,
+      "torchvision_index": 2,
+      "detr_index": 2
+    },
+    {
+      "id": 3,
+      "name": "car",
+      "yolo_index": 2,
+      "torchvision_index": 3,
+      "detr_index": 3
+    },
+    {
+      "id": 4,
+      "name": "motorcycle",
+      "yolo_index": 3,
+      "torchvision_index": 4,
+      "detr_index": 4
+    },
+    {
+      "id": 5,
+      "name": "airplane",
+      "yolo_index": 4,
+      "torchvision_index": 5,
+      "detr_index": 5
+    },
+    {
+      "id": 6,
+      "name": "bus",
+      "yolo_index": 5,
+      "torchvision_index": 6,
+      "detr_index": 6
+    },
+    {
+      "id": 7,
+      "name": "train",
+      "yolo_index": 6,
+      "torchvision_index": 7,
+      "detr_index": 7
+    },
+    {
+      "id": 8,
+      "name": "truck",
+      "yolo_index": 7,
+      "torchvision_index": 8,
+      "detr_index": 8
+    },
+    {
+      "id": 9,
+      "name": "boat",
+      "yolo_index": 8,
+      "torchvision_index": 9,
+      "detr_index": 9
+    },
+    {
+      "id": 10,
+      "name": "traffic light",
+      "yolo_index": 9,
+      "torchvision_index": 10,
+      "detr_index": 10
+    },
+    {
+      "id": 11,
+      "name": "fire hydrant",
+      "yolo_index": 10,
+      "torchvision_index": 11,
+      "detr_index": 11
+    },
+    {
+      "id": 13,
+      "name": "stop sign",
+      "yolo_index": 11,
+      "torchvision_index": 13,
+      "detr_index": 13
+    },
+    {
+      "id": 14,
+      "name": "parking meter",
+      "yolo_index": 12,
+      "torchvision_index": 14,
+      "detr_index": 14
+    },
+    {
+      "id": 15,
+      "name": "bench",
+      "yolo_index": 13,
+      "torchvision_index": 15,
+      "detr_index": 15
+    },
+    {
+      "id": 16,
+      "name": "bird",
+      "yolo_index": 14,
+      "torchvision_index": 16,
+      "detr_index": 16
+    },
+    {
+      "id": 17,
+      "name": "cat",
+      "yolo_index": 15,
+      "torchvision_index": 17,
+      "detr_index": 17
+    },
+    {
+      "id": 18,
+      "name": "dog",
+      "yolo_index": 16,
+      "torchvision_index": 18,
+      "detr_index": 18
+    },
+    {
+      "id": 19,
+      "name": "horse",
+      "yolo_index": 17,
+      "torchvision_index": 19,
+      "detr_index": 19
+    },
+    {
+      "id": 20,
+      "name": "sheep",
+      "yolo_index": 18,
+      "torchvision_index": 20,
+      "detr_index": 20
+    },
+    {
+      "id": 21,
+      "name": "cow",
+      "yolo_index": 19,
+      "torchvision_index": 21,
+      "detr_index": 21
+    },
+    {
+      "id": 22,
+      "name": "elephant",
+      "yolo_index": 20,
+      "torchvision_index": 22,
+      "detr_index": 22
+    },
+    {
+      "id": 23,
+      "name": "bear",
+      "yolo_index": 21,
+      "torchvision_index": 23,
+      "detr_index": 23
+    },
+    {
+      "id": 24,
+      "name": "zebra",
+      "yolo_index": 22,
+      "torchvision_index": 24,
+      "detr_index": 24
+    },
+    {
+      "id": 25,
+      "name": "giraffe",
+      "yolo_index": 23,
+      "torchvision_index": 25,
+      "detr_index": 25
+    },
+    {
+      "id": 27,
+      "name": "backpack",
+      "yolo_index": 24,
+      "torchvision_index": 27,
+      "detr_index": 27
+    },
+    {
+      "id": 28,
+      "name": "umbrella",
+      "yolo_index": 25,
+      "torchvision_index": 28,
+      "detr_index": 28
+    },
+    {
+      "id": 31,
+      "name": "handbag",
+      "yolo_index": 26,
+      "torchvision_index": 31,
+      "detr_index": 31
+    },
+    {
+      "id": 32,
+      "name": "tie",
+      "yolo_index": 27,
+      "torchvision_index": 32,
+      "detr_index": 32
+    },
+    {
+      "id": 33,
+      "name": "suitcase",
+      "yolo_index": 28,
+      "torchvision_index": 33,
+      "detr_index": 33
+    },
+    {
+      "id": 34,
+      "name": "frisbee",
+      "yolo_index": 29,
+      "torchvision_index": 34,
+      "detr_index": 34
+    },
+    {
+      "id": 35,
+      "name": "skis",
+      "yolo_index": 30,
+      "torchvision_index": 35,
+      "detr_index": 35
+    },
+    {
+      "id": 36,
+      "name": "snowboard",
+      "yolo_index": 31,
+      "torchvision_index": 36,
+      "detr_index": 36
+    },
+    {
+      "id": 37,
+      "name": "sports ball",
+      "yolo_index": 32,
+      "torchvision_index": 37,
+      "detr_index": 37
+    },
+    {
+      "id": 38,
+      "name": "kite",
+      "yolo_index": 33,
+      "torchvision_index": 38,
+      "detr_index": 38
+    },
+    {
+      "id": 39,
+      "name": "baseball bat",
+      "yolo_index": 34,
+      "torchvision_index": 39,
+      "detr_index": 39
+    },
+    {
+      "id": 40,
+      "name": "baseball glove",
+      "yolo_index": 35,
+      "torchvision_index": 40,
+      "detr_index": 40
+    },
+    {
+      "id": 41,
+      "name": "skateboard",
+      "yolo_index": 36,
+      "torchvision_index": 41,
+      "detr_index": 41
+    },
+    {
+      "id": 42,
+      "name": "surfboard",
+      "yolo_index": 37,
+      "torchvision_index": 42,
+      "detr_index": 42
+    },
+    {
+      "id": 43,
+      "name": "tennis racket",
+      "yolo_index": 38,
+      "torchvision_index": 43,
+      "detr_index": 43
+    },
+    {
+      "id": 44,
+      "name": "bottle",
+      "yolo_index": 39,
+      "torchvision_index": 44,
+      "detr_index": 44
+    },
+    {
+      "id": 46,
+      "name": "wine glass",
+      "yolo_index": 40,
+      "torchvision_index": 46,
+      "detr_index": 46
+    },
+    {
+      "id": 47,
+      "name": "cup",
+      "yolo_index": 41,
+      "torchvision_index": 47,
+      "detr_index": 47
+    },
+    {
+      "id": 48,
+      "name": "fork",
+      "yolo_index": 42,
+      "torchvision_index": 48,
+      "detr_index": 48
+    },
+    {
+      "id": 49,
+      "name": "knife",
+      "yolo_index": 43,
+      "torchvision_index": 49,
+      "detr_index": 49
+    },
+    {
+      "id": 50,
+      "name": "spoon",
+      "yolo_index": 44,
+      "torchvision_index": 50,
+      "detr_index": 50
+    },
+    {
+      "id": 51,
+      "name": "bowl",
+      "yolo_index": 45,
+      "torchvision_index": 51,
+      "detr_index": 51
+    },
+    {
+      "id": 52,
+      "name": "banana",
+      "yolo_index": 46,
+      "torchvision_index": 52,
+      "detr_index": 52
+    },
+    {
+      "id": 53,
+      "name": "apple",
+      "yolo_index": 47,
+      "torchvision_index": 53,
+      "detr_index": 53
+    },
+    {
+      "id": 54,
+      "name": "sandwich",
+      "yolo_index": 48,
+      "torchvision_index": 54,
+      "detr_index": 54
+    },
+    {
+      "id": 55,
+      "name": "orange",
+      "yolo_index": 49,
+      "torchvision_index": 55,
+      "detr_index": 55
+    },
+    {
+      "id": 56,
+      "name": "broccoli",
+      "yolo_index": 50,
+      "torchvision_index": 56,
+      "detr_index": 56
+    },
+    {
+      "id": 57,
+      "name": "carrot",
+      "yolo_index": 51,
+      "torchvision_index": 57,
+      "detr_index": 57
+    },
+    {
+      "id": 58,
+      "name": "hot dog",
+      "yolo_index": 52,
+      "torchvision_index": 58,
+      "detr_index": 58
+    },
+    {
+      "id": 59,
+      "name": "pizza",
+      "yolo_index": 53,
+      "torchvision_index": 59,
+      "detr_index": 59
+    },
+    {
+      "id": 60,
+      "name": "donut",
+      "yolo_index": 54,
+      "torchvision_index": 60,
+      "detr_index": 60
+    },
+    {
+      "id": 61,
+      "name": "cake",
+      "yolo_index": 55,
+      "torchvision_index": 61,
+      "detr_index": 61
+    },
+    {
+      "id": 62,
+      "name": "chair",
+      "yolo_index": 56,
+      "torchvision_index": 62,
+      "detr_index": 62
+    },
+    {
+      "id": 63,
+      "name": "couch",
+      "yolo_index": 57,
+      "torchvision_index": 63,
+      "detr_index": 63
+    },
+    {
+      "id": 64,
+      "name": "potted plant",
+      "yolo_index": 58,
+      "torchvision_index": 64,
+      "detr_index": 64
+    },
+    {
+      "id": 65,
+      "name": "bed",
+      "yolo_index": 59,
+      "torchvision_index": 65,
+      "detr_index": 65
+    },
+    {
+      "id": 67,
+      "name": "dining table",
+      "yolo_index": 60,
+      "torchvision_index": 67,
+      "detr_index": 67
+    },
+    {
+      "id": 70,
+      "name": "toilet",
+      "yolo_index": 61,
+      "torchvision_index": 70,
+      "detr_index": 70
+    },
+    {
+      "id": 72,
+      "name": "tv",
+      "yolo_index": 62,
+      "torchvision_index": 72,
+      "detr_index": 72
+    },
+    {
+      "id": 73,
+      "name": "laptop",
+      "yolo_index": 63,
+      "torchvision_index": 73,
+      "detr_index": 73
+    },
+    {
+      "id": 74,
+      "name": "mouse",
+      "yolo_index": 64,
+      "torchvision_index": 74,
+      "detr_index": 74
+    },
+    {
+      "id": 75,
+      "name": "remote",
+      "yolo_index": 65,
+      "torchvision_index": 75,
+      "detr_index": 75
+    },
+    {
+      "id": 76,
+      "name": "keyboard",
+      "yolo_index": 66,
+      "torchvision_index": 76,
+      "detr_index": 76
+    },
+    {
+      "id": 77,
+      "name": "cell phone",
+      "yolo_index": 67,
+      "torchvision_index": 77,
+      "detr_index": 77
+    },
+    {
+      "id": 78,
+      "name": "microwave",
+      "yolo_index": 68,
+      "torchvision_index": 78,
+      "detr_index": 78
+    },
+    {
+      "id": 79,
+      "name": "oven",
+      "yolo_index": 69,
+      "torchvision_index": 79,
+      "detr_index": 79
+    },
+    {
+      "id": 80,
+      "name": "toaster",
+      "yolo_index": 70,
+      "torchvision_index": 80,
+      "detr_index": 80
+    },
+    {
+      "id": 81,
+      "name": "sink",
+      "yolo_index": 71,
+      "torchvision_index": 81,
+      "detr_index": 81
+    },
+    {
+      "id": 82,
+      "name": "refrigerator",
+      "yolo_index": 72,
+      "torchvision_index": 82,
+      "detr_index": 82
+    },
+    {
+      "id": 84,
+      "name": "book",
+      "yolo_index": 73,
+      "torchvision_index": 84,
+      "detr_index": 84
+    },
+    {
+      "id": 85,
+      "name": "clock",
+      "yolo_index": 74,
+      "torchvision_index": 85,
+      "detr_index": 85
+    },
+    {
+      "id": 86,
+      "name": "vase",
+      "yolo_index": 75,
+      "torchvision_index": 86,
+      "detr_index": 86
+    },
+    {
+      "id": 87,
+      "name": "scissors",
+      "yolo_index": 76,
+      "torchvision_index": 87,
+      "detr_index": 87
+    },
+    {
+      "id": 88,
+      "name": "teddy bear",
+      "yolo_index": 77,
+      "torchvision_index": 88,
+      "detr_index": 88
+    },
+    {
+      "id": 89,
+      "name": "hair drier",
+      "yolo_index": 78,
+      "torchvision_index": 89,
+      "detr_index": 89
+    },
+    {
+      "id": 90,
+      "name": "toothbrush",
+      "yolo_index": 79,
+      "torchvision_index": 90,
+      "detr_index": 90
+    }
+  ]
+}

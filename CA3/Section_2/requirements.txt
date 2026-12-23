@@ -1,0 +1,24 @@
+# Object-detection assignment — validated environment
+# Tested with Python 3.14.7 on Windows 11 (CPU only), 2026-11.
+# Python 3.10-3.13 are also supported; on Python <= 3.13 use the current torch/transformers releases.
+
+# --- core -------------------------------------------------------------------
+torch>=2.4
+torchvision>=0.19
+numpy>=1.26
+pillow>=10.0
+matplotlib>=3.7
+pandas>=2.0
+opencv-python>=4.8          # CLAHE / blur / sharpening (opencv-python-headless works too)
+
+# --- the three detectors ----------------------------------------------------
+ultralytics>=8.2            # YOLOv8 (+ automatic yolov8n.pt download)
+transformers>=4.40          # DETR
+timm>=0.9                   # REQUIRED by transformers>=5 for DETR's CNN backbone
+pycocotools>=2.0.7          # official COCO evaluation
+
+# --- notebook ---------------------------------------------------------------
+jupyter>=1.0
+ipykernel>=6.25
+nbformat>=5.9
+nbclient>=0.9

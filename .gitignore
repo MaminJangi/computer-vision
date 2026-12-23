@@ -8,3 +8,10 @@ venv/
 .DS_Store
 Thumbs.db
 /CA2/README_FA.md
+/CA3/HW3_Fani.zip
+/CA3/Section_3/data/
+/CA3/Section_3/weights/
+/CA3/**/*.pt
+/CA3/**/*.pth
+/CA3/**/*.safetensors
+/CA3/**/~$*.docx
