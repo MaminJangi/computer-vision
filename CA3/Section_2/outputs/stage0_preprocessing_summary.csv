@@ -1,0 +1,4 @@
+preprocessing,detections@0.25
+original,10
+clahe,10
+gaussian_blur,6

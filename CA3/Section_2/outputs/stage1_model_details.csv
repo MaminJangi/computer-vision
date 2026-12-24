@@ -1,0 +1,4 @@
+model,parameters,mapped_categories,device
+Faster R-CNN,43712278,80,cuda
+YOLOv8n,3151904,80,cuda
+DETR,41524768,80,cuda
