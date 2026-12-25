@@ -1,49 +1,108 @@
 # Computer Assignment 3
 
-Fundamentals of Computer Vision, University of Tehran, fall semester 1405–1406.
+Fundamentals of Computer Vision, University of Tehran,
+Fall Semester 1405–1406.
 
 ## Sections
 
-| Section | Topic | Notebook |
-| --- | --- | --- |
-| 1 | Image classification | [Sec1.ipynb](Section_1/Sec1.ipynb) |
-| 2 | Object detection | [Sec2.ipynb](Section_2/Sec2.ipynb) |
-| 3 | Semantic segmentation | [Sec3.ipynb](Section_3/Sec3.ipynb) |
-| 4 | Advanced segmentation | [Sec4.ipynb](Section_4/Sec4.ipynb) |
+| Section | Topic | Notebook | Status |
+| --- | --- | --- | --- |
+| 1 | Image Classification | [Sec1.ipynb](Section_1/Sec1.ipynb) | Completed (available data) |
+| 2 | Object Detection | [Sec2.ipynb](Section_2/Sec2.ipynb) | Completed |
+| 3 | Semantic Segmentation | [Sec3.ipynb](Section_3/Sec3.ipynb) | Completed (public samples) |
+| 4 | Advanced Segmentation | [Sec4.ipynb](Section_4/Sec4.ipynb) | Completed |
 
-The [assignment brief](HW3.pdf) and the original course notebooks define the requirements. The [editable Persian report template](CA3_Report.docx) follows the CA2 report style.
+## Report
+
+- [Assignment Instructions](HW3.pdf)
+- [Final Persian Report](CA3_Report.docx)
+
+The final report covers all four sections, including
+experimental results, figures, tables, comparisons,
+and analytical answers.
 
 ## Setup
 
-Use Python 3.10–3.12 and a virtual environment. Install a PyTorch and torchvision pair compatible with your CPU or GPU using the [PyTorch installation instructions](https://pytorch.org/get-started/locally/).
+Use Python 3.10–3.12 and a virtual environment.
+Install PyTorch and torchvision compatible with your
+CPU or GPU.
 
-From `CA3/`, install the remaining dependencies and start JupyterLab.
+From the CA3 directory, run:
 
-```sh
-python -m pip install -r requirements.txt
-python -m jupyterlab
-```
+    python -m pip install -r requirements.txt
+    python -m jupyterlab
 
-Run each notebook from its own section directory so its relative dataset and output paths resolve correctly. The first run may download official pretrained weights and the Section 3 dataset. Keep the weights fixed and use inference mode throughout.
+Run each notebook from its own section directory.
+Download the required datasets and pretrained weights
+according to the notebook instructions.
 
-## Section workflow
+## Section 1 — Image Classification
 
-- **Section 1:** Evaluate ResNet50, MobileNetV3-Large, ViT-B/16 and CLIP ViT-B/32 on the visible images, perturbations, benchmarks, explanation methods, and held-out evaluation in Native and Closed-Set modes. Complete all five stages and their analytical questions. The PDF and notebook describe 12 visible images/classes. The archive contains no `blind_test/` folder. Report the available results and evaluate the independent held-out set when its official images and labels are provided.
-- **Section 2:** The object-detection notebook completes TODOs 1–14 and all analytical questions for Faster R-CNN, YOLOv8n and DETR-R50. It includes a confidence-threshold sweep, IoU matching, COCO AP, hard-image analysis, GPU timing and the optional YOLOv8s comparison. See the [exported comparison table](Section_2/outputs/comparison.csv).
-- **Section 3:** Run the provided U-Net, DeepLabV3-ResNet50 and SegFormer-B0 notebook. Preserve the official split and binary mapping, compare base and four altered inputs, analyze boundary errors, and answer the notebook's questions. The PDF specifies 21 images, while the provided README says 12 public images and that TA-only challenge images are excluded. Record the actual evaluated sample count and verify access to any additional images before claiming full-set results.
-- **Section 4:** Record initial predictions for the six input images, complete the Mask R-CNN and YOLOv8-Seg experiments, compare against DeepLabV3, and implement Watershed on synthetic and real masks. Complete the architecture comparison, final analysis, and any chosen bonus experiments.
+Evaluation of ResNet50, MobileNetV3-Large, ViT-B/16
+and CLIP ViT-B/32, including Native and Closed-Set
+classification, image perturbations, performance
+benchmarks and explainability methods.
 
-## Outputs
+The official blind test images were not available.
 
-Use each section's `outputs/` directory for generated result files, figures, and evaluation CSVs. Keep the exact Section 3 notebook output filenames:
+## Section 2 — Object Detection
 
-- `aggregate_metrics.csv`
-- `per_image_metrics.csv`
-- `preprocessing_ablation.csv`
-- `inference_timing.csv`
+Evaluation of Faster R-CNN, YOLOv8n and DETR-R50,
+including confidence thresholds, IoU matching,
+COCO AP, hard-image analysis, inference timing
+and optional YOLOv8s comparison.
 
-Section 3 additionally requires at least four Original/Ground Truth/Prediction/Error Map figures, checkpoint sources, library versions, hardware details, and a 4–6 page report section.
+[Comparison results](Section_2/outputs/comparison.csv)
 
-Execute all four notebooks from top to bottom and export the completed report as PDF. The deliverables also include the segmentation outputs and required CSVs.
+## Section 3 — Semantic Segmentation
 
-The supplied ZIP is retained locally. The extracted course materials and original notebook filenames are the working copies.
+Evaluation of U-Net, DeepLabV3-ResNet50 and
+SegFormer-B0 on 12 available public test images.
+
+The experiments include:
+
+- Binary segmentation evaluation
+- IoU, mIoU and Pixel Accuracy
+- Preprocessing ablation
+- Inference timing
+- Prediction and error map visualization
+- Analytical questions
+
+The TA-only challenge images were not evaluated.
+
+### Section 3 Outputs
+
+- [Aggregate Metrics](Section_3/outputs/aggregate_metrics.csv)
+- [Per-Image Metrics](Section_3/outputs/per_image_metrics.csv)
+- [Preprocessing Ablation](Section_3/outputs/preprocessing_ablation.csv)
+- [Inference Timing](Section_3/outputs/inference_timing.csv)
+
+## Section 4 — Advanced Segmentation
+
+Evaluation of Mask R-CNN and YOLOv8m-Seg on six
+sample images.
+
+The experiments include:
+
+- Instance segmentation
+- Semantic and instance segmentation comparison
+- Watershed and GMM post-processing
+- Mask2Former panoptic segmentation
+- Preprocessing ablation
+- Architecture comparison
+- Final analytical discussion
+
+### Section 4 Outputs
+
+- [Mask R-CNN Ablation](Section_4/Mask_R-CNN_ablation.csv)
+- [YOLOv8m-Seg Ablation](Section_4/YOLOv8m-seg_ablation.csv)
+
+## Deliverables
+
+- Four completed notebooks with saved outputs
+- Experimental CSV files
+- Sample images
+- Final Persian report
+
+Large downloaded datasets and pretrained model
+weights are not included in the repository.
